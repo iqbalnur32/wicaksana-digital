@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Disallow admin or config directories if added later
+Disallow: /includes/
+Disallow: /assets/
+
+Sitemap: https://wicaksanadigital.com/sitemap.xml
